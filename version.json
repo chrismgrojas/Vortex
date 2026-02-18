@@ -1,7 +1,7 @@
 {
   "latest_version": "2.5.1",
   "release_date": "2026-02-18",
-  "download_url": "https://ericsson-my.sharepoint.com/:u:/r/personal/christian_manuel_garcia_ericsson_com/Documents/Documents/Vortex_app/2_5_1/2_5_1.zip?download=1",
   "release_notes": "✨ Improvements:\n- New Update Notification System added.\n- Performance improvements in Grafana.\n.",
   "is_critical": false
+
 }
